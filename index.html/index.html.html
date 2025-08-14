@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chatter Klass AJK — Art & Design Institute</title>
+  <meta name="description" content="Chatter Klass AJK is a hub for Painting, Textile Design, and Graphic Design—blending Kashmiri cultural heritage with modern practice." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Chatter Klass AJK — Art & Design Institute" />
+  <meta property="og:description" content="Programs in Painting, Textile Design, and Graphic Design rooted in the cultural heritage of AJK." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="/" />
+  <meta property="og:image" content="https://i.imghippo.com/files/ZJA2513tw.png" />
+  <link rel="preload" as="image" href="https://i.imghippo.com/files/ZJA2513tw.png" />
+
+  <!-- Schema.org JSON-LD for an educational organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Chatter Klass AJK",
+    "url": "",
+    "logo": "https://i.imghippo.com/files/ZJA2513tw.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chatter Klass",
+      "addressRegion": "Azad Jammu & Kashmir",
+      "addressCountry": "PK"
+    },
+    "department": [
+      {"@type":"CollegeOrUniversity","name":"Painting"},
+      {"@type":"CollegeOrUniversity","name":"Textile Design"},
+      {"@type":"CollegeOrUniversity","name":"Graphic Design"}
+    ]
+  }
+  </script>
+
+  <style>
+    :root{
+      --saffron:#D48400; /* saffron accent */
+      --emerald:#1E7F5C; /* emerald green */
+      --walnut:#5A4636;  /* walnut brown */
+      --offwhite:#F8F6F1;/* parchment */
+      --ink:#202224;     /* body text */
+      --bg:#FFFFFF;      /* base */
+      --muted:#6b7280;   /* gray */
+      --ring: rgba(212,132,0,.35);
+      --shadow: 0 10px 20px rgba(0,0,0,.08);
+    }
+    [data-theme="dark"]{
+      --bg:#0b0c0d;
+      --ink:#e7e7e8;
+      --offwhite:#141517;
+      --muted:#a1a1aa;
+      --shadow: 0 10px 20px rgba(0,0,0,.25);
+    }
+    html,body{height:100%}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, "Noto Sans", Arial, sans-serif;
+      color:var(--ink); background:var(--bg);
+      line-height:1.6;
+      scroll-behavior:smooth;
+    }
+    .container{max-width:1200px; margin-inline:auto; padding:0 1rem}
+    a{color:var(--emerald); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .btn{display:inline-block; padding:.75rem 1rem; border-radius:999px; border:1px solid transparent; background:var(--emerald); color:#fff; box-shadow:var(--shadow)}
+    .btn:hover{filter:brightness(1.05)}
+    .btn.outline{background:transparent; color:var(--emerald); border-color:var(--emerald)}
+    .tag{display:inline-block; padding:.25rem .6rem; border-radius:999px; background:var(--offwhite); color:var(--walnut); font-size:.8rem}
+
+    /* Header */
+    .skip-link{position:absolute; left:-9999px}
+    .skip-link:focus{left:1rem; top:1rem; background:var(--emerald); color:#fff; padding:.5rem 1rem; z-index:1000}
+    header{position:sticky; top:0; z-index:50; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:saturate(1.4) blur(8px); border-bottom:1px solid color-mix(in srgb, var(--muted) 25%, transparent)}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:.6rem 0}
+    .brand{display:flex; align-items:center; gap:.75rem}
+    .brand img{height:46px; width:auto; object-fit:contain}
+    nav ul{display:flex; gap:1rem; list-style:none; margin:0; padding:0}
+    nav a{color:var(--ink); font-weight:600}
+    .menu-toggle{display:none}
+    @media (max-width: 900px){
+      nav ul{display:none}
+      .menu-toggle{display:inline-flex; align-items:center; gap:.4rem; border:1px solid color-mix(in srgb, var(--muted) 35%, transparent); padding:.4rem .7rem; border-radius:10px; background:transparent; color:var(--ink)}
+      .mobile-menu{display:none; position:absolute; inset: calc(100% + 1px) 0 auto 0; background:var(--bg); border-bottom:1px solid color-mix(in srgb, var(--muted) 25%, transparent)}
+      .mobile-menu.open{display:block}
+      .mobile-menu a{display:block; padding:1rem; border-top:1px solid color-mix(in srgb, var(--muted) 15%, transparent); color:var(--ink)}
+    }
+
+    /* Hero */
+    .hero{position:relative; padding:5rem 0 3rem; background:linear-gradient(135deg, color-mix(in srgb, var(--offwhite) 92%, transparent), var(--bg))}
+    .hero-grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:2rem; align-items:center}
+    .hero h1{font-size:clamp(2rem, 4vw, 3rem); line-height:1.15; margin:0 0 1rem}
+    .hero p{font-size:1.1rem; color:var(--muted)}
+    .hero-card{background:var(--bg); border:1px solid color-mix(in srgb, var(--muted) 25%, transparent); border-radius:18px; padding:1rem; box-shadow:var(--shadow)}
+    .hero-card img{width:100%; height:280px; object-fit:cover; border-radius:12px}
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+
+    /* Sections */
+    section{padding:3rem 0}
+    .section-title{display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.5rem}
+    .section-title h2{margin:0; font-size:1.6rem}
+    .grid{display:grid; gap:1.2rem}
+    .grid.cols-3{grid-template-columns:repeat(3, 1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2, 1fr)}
+    @media (max-width:900px){
+      .grid.cols-3{grid-template-columns:1fr}
+      .grid.cols-2{grid-template-columns:1fr}
+    }
+
+    .card{background:var(--bg); border:1px solid color-mix(in srgb, var(--muted) 25%, transparent); border-radius:16px; padding:1rem; box-shadow:var(--shadow)}
+    .card h3{margin-top:0}
+    .card img{width:100%; height:200px; object-fit:cover; border-radius:12px}
+
+    /* Gallery */
+    .filters{display:flex; flex-wrap:wrap; gap:.5rem}
+    .filters button{padding:.5rem .8rem; border-radius:999px; border:1px solid color-mix(in srgb, var(--muted) 30%, transparent); background:var(--offwhite); color:var(--walnut)}
+    .filters button.active{border-color:var(--emerald); outline:2px solid var(--ring)}
+    .gallery{display:grid; grid-template-columns:repeat(4, 1fr); gap:10px}
+    .gallery figure{margin:0; position:relative; overflow:hidden; border-radius:12px; border:1px solid color-mix(in srgb, var(--muted) 25%, transparent)}
+    .gallery img{display:block; width:100%; height:180px; object-fit:cover; transition:transform .4s ease}
+    .gallery figure:hover img{transform:scale(1.04)}
+    @media (max-width: 1100px){.gallery{grid-template-columns:repeat(3,1fr)}}
+    @media (max-width: 800px){.gallery{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width: 520px){.gallery{grid-template-columns:1fr}}
+
+    /* Footer */
+    footer{border-top:1px solid color-mix(in srgb, var(--muted) 25%, transparent); padding:2rem 0; background:linear-gradient(0deg, color-mix(in srgb, var(--offwhite) 80%, transparent), transparent)}
+    .footer-grid{display:grid; grid-template-columns: 1.2fr .8fr .8fr; gap:1.2rem}
+    .footer-logo{display:flex; align-items:center; gap:.75rem}
+    .footer-logo img{height:40px}
+    .footnote{margin-top:1rem; color:var(--muted); font-size:.9rem}
+    @media (max-width:900px){.footer-grid{grid-template-columns:1fr}}
+
+    /* Forms */
+    input, select, textarea{width:100%; padding:.7rem .9rem; border-radius:10px; border:1px solid color-mix(in srgb, var(--muted) 30%, transparent); background:var(--bg); color:var(--ink)}
+    input:focus, select:focus, textarea:focus{outline:2px solid var(--ring); border-color:var(--emerald)}
+    label{font-weight:600; display:block; margin:.4rem 0}
+
+    /* Utility */
+    .muted{color:var(--muted)}
+    .divider{height:1px; background:color-mix(in srgb, var(--muted) 25%, transparent); margin:1.5rem 0}
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header aria-label="Site header">
+    <div class="container nav">
+      <a class="brand" href="#" aria-label="Chatter Klass AJK home">
+        <img src="https://i.imghippo.com/files/ZJA2513tw.png" alt="Chatter Klass AJK Logo" width="184" height="46" />
+      </a>
+      <nav aria-label="Primary">
+        <button class="menu-toggle" aria-controls="mobile-menu" aria-expanded="false" id="menuToggle">☰ Menu</button>
+        <ul class="desktop-menu" id="desktopMenu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#faculty">Faculty</a></li>
+          <li><a href="#student-life">Student Life</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#news">News</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#student-life">Student Life</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div>
+          <h1 id="heroTitle">Preserving Heritage, Shaping Futures</h1>
+          <p>Chatter Klass AJK is an art & design institute where Kashmiri cultural heritage meets contemporary creative practice. Explore programs in <strong>Painting</strong>, <strong>Textile Design</strong>, and <strong>Graphic Design</strong>.</p>
+          <div style="display:flex; gap:.6rem; margin-top:1rem">
+            <a class="btn" href="#programs">Explore Programs</a>
+            <a class="btn outline" href="#admissions" aria-label="Admissions details">Admissions</a>
+            <button class="btn outline" id="themeToggle" aria-label="Toggle dark mode">🌗 Theme</button>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Spotlight">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1920&auto=format&fit=crop" alt="Student artwork collage" />
+          <div style="padding:.6rem 0 .2rem">
+            <div class="tag">New</div>
+            <h3 style="margin:.4rem 0 0">2025 Annual Degree Show</h3>
+            <p class="muted" style="margin:.2rem 0 0">An exhibition celebrating thesis projects across Painting, Textile, and Graphic Design.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="aboutTitle">About Us</h2>
+          <span class="tag">Chatter Klass • AJK</span>
+        </div>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>Who We Are</h3>
+            <p>We are a community of artists, designers, and researchers committed to preserving the rich cultural heritage of Azad Jammu & Kashmir while pushing the boundaries of contemporary practice. Our approach blends studio-based learning with field research, collaboration, and professional mentorship.</p>
+            <div class="divider"></div>
+            <h3>Mission</h3>
+            <p>To nurture creativity and preserve cultural heritage while equipping students with modern design skills to excel locally and globally.</p>
+            <h3>Vision</h3>
+            <p>To be a leading center of excellence in art and design, recognized for innovation, cultural preservation, and professional training.</p>
+          </div>
+          <div class="card">
+            <h3>Why Choose Us</h3>
+            <ul>
+              <li>Studio-intensive programs led by practicing artists and designers</li>
+              <li>Curricula aligned with industry standards and cultural research</li>
+              <li>Exhibition and community engagement opportunities</li>
+              <li>Accessible faculty mentorship and career guidance</li>
+            </ul>
+            <div class="divider"></div>
+            <h3>At a Glance</h3>
+            <p class="muted">Location: Chatter Klass, AJK • Programs: Painting, Textile, Graphic • Format: Full-time studio</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" aria-labelledby="programsTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="programsTitle">Programs</h2>
+          <a class="btn outline" href="#admissions">How to Apply</a>
+        </div>
+        <div class="grid cols-3">
+          <article class="card" aria-labelledby="prog1">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1504198266285-165a9b0a9f63?q=80&w=1920&auto=format&fit=crop" alt="Painting studio with canvases" />
+            <h3 id="prog1">Painting</h3>
+            <p>Classical technique meets contemporary inquiry—develop your personal visual language through drawing, color, material exploration, and exhibition practice.</p>
+            <p class="muted">Core: Drawing, Color, Composition, Art History, Critique</p>
+          </article>
+          <article class="card" aria-labelledby="prog2">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1520975922284-9d9d2183d07a?q=80&w=1920&auto=format&fit=crop" alt="Textile weaving loom and patterns" />
+            <h3 id="prog2">Textile Design</h3>
+            <p>From fiber to fabric—explore weaving, printing, dyeing, and surface design, integrating Kashmiri motifs with sustainable practices and modern production.</p>
+            <p class="muted">Core: Weave, Print, Surface, CAD for Textiles, Sustainability</p>
+          </article>
+          <article class="card" aria-labelledby="prog3">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1920&auto=format&fit=crop" alt="Graphic design workspace with posters" />
+            <h3 id="prog3">Graphic Design</h3>
+            <p>Communicate with impact—learn branding, typography, editorial and digital design, motion fundamentals, and human-centered design methods.</p>
+            <p class="muted">Core: Typography, Branding, Layout, UI Basics, Motion</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" aria-labelledby="newsTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="newsTitle">News & Announcements</h2>
+          <a class="btn outline" href="#">View all</a>
+        </div>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3>Admissions Deadline Extended</h3>
+            <p class="muted">Posted: Aug 13, 2025</p>
+            <p>Due to regional weather conditions, undergraduate application deadlines have been extended. Check the Admissions page for updated dates.</p>
+            <a href="#admissions">Read more →</a>
+          </article>
+          <article class="card">
+            <h3>Textile Workshop: Natural Dyes</h3>
+            <p class="muted">Posted: Aug 02, 2025</p>
+            <p>A hands-on intensive exploring sustainable dyeing practices rooted in local Kashmiri plant sources.</p>
+            <a href="#">Register →</a>
+          </article>
+          <article class="card">
+            <h3>Graphic Design Alumni Talk</h3>
+            <p class="muted">Posted: Jul 25, 2025</p>
+            <p>Join industry leaders for a conversation about contemporary branding and digital portfolios.</p>
+            <a href="#">Details →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="galleryTitle">Gallery</h2>
+          <div class="filters" role="toolbar" aria-label="Gallery filters">
+            <button class="active" data-filter="all" aria-pressed="true">All</button>
+            <button data-filter="painting">Painting</button>
+            <button data-filter="textile">Textile</button>
+            <button data-filter="graphic">Graphic</button>
+          </div>
+        </div>
+        <div class="gallery" id="galleryGrid">
+          <figure data-cat="painting"><img loading="lazy" src="https://images.unsplash.com/photo-1504198266285-165a9b0a9f63?q=80&w=1600&auto=format&fit=crop" alt="Oil painting in progress" /></figure>
+          <figure data-cat="painting"><img loading="lazy" src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1600&auto=format&fit=crop" alt="Watercolor landscape" /></figure>
+          <figure data-cat="textile"><img loading="lazy" src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?q=80&w=1600&auto=format&fit=crop" alt="Handloom textile pattern" /></figure>
+          <figure data-cat="textile"><img loading="lazy" src="https://images.unsplash.com/photo-1520975922284-9d9d2183d07a?q=80&w=1600&auto=format&fit=crop" alt="Block printed fabric" /></figure>
+          <figure data-cat="graphic"><img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop" alt="Poster wall, graphic design" /></figure>
+          <figure data-cat="graphic"><img loading="lazy" src="https://images.unsplash.com/photo-1522199710521-72d69614c702?q=80&w=1600&auto=format&fit=crop" alt="Branding mockups on desk" /></figure>
+          <figure data-cat="painting"><img loading="lazy" src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1600&auto=format&fit=crop" alt="Palette and brushes" /></figure>
+          <figure data-cat="textile"><img loading="lazy" src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1600&auto=format&fit=crop" alt="Textile yarns" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions -->
+    <section id="admissions" aria-labelledby="admissionsTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="admissionsTitle">Admissions</h2>
+          <a class="btn" href="#apply">Apply Now</a>
+        </div>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3>1) Check Requirements</h3>
+            <p>Portfolio (10–15 pieces), academic transcripts, CNIC/B-Form, two recommendations, and statement of purpose.</p>
+          </div>
+          <div class="card">
+            <h3>2) Submit Application</h3>
+            <p>Complete the online form and upload documents. Shortlisted candidates will be invited for interview/aptitude test.</p>
+          </div>
+          <div class="card">
+            <h3>3) Interview & Decision</h3>
+            <p>Faculty review, interview, and final decision via email and portal within two weeks of the interview.</p>
+          </div>
+        </div>
+        <div class="card" id="apply" aria-label="Application form">
+          <h3>Quick Application</h3>
+          <form onsubmit="event.preventDefault(); alert('Thank you! Your sample application has been recorded.'); this.reset();">
+            <div class="grid cols-3">
+              <div>
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div>
+                <label for="program">Program</label>
+                <select id="program" name="program" required>
+                  <option value="">Choose…</option>
+                  <option>Painting</option>
+                  <option>Textile Design</option>
+                  <option>Graphic Design</option>
+                </select>
+              </div>
+            </div>
+            <label for="statement">Statement (optional)</label>
+            <textarea id="statement" name="statement" rows="4" placeholder="Tell us about your interests…"></textarea>
+            <div style="margin-top: .8rem">
+              <button class="btn" type="submit">Submit Application</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" aria-labelledby="facultyTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="facultyTitle">Faculty & Staff</h2>
+          <span class="tag">Mentors</span>
+        </div>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3>Dr. Sana Raza</h3>
+            <p class="muted">Head of Painting</p>
+            <p>Research focus in contemporary figurative practice and material studies.</p>
+          </article>
+          <article class="card">
+            <h3>Umar Latif</h3>
+            <p class="muted">Coordinator, Textile Design</p>
+            <p>Specialist in sustainable dyeing and indigenous weave structures.</p>
+          </article>
+          <article class="card">
+            <h3>Hiba Qureshi</h3>
+            <p class="muted">Senior Lecturer, Graphic Design</p>
+            <p>Brand systems, editorial design, and motion fundamentals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Life -->
+    <section id="student-life" aria-labelledby="lifeTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="lifeTitle">Student Life</h2>
+          <span class="tag">Studios • Clubs • Exhibitions</span>
+        </div>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3>Studios & Workshops</h3>
+            <p>Well-equipped painting studios, print labs, looms, and digital suites for graphics.</p>
+          </div>
+          <div class="card">
+            <h3>Clubs & Communities</h3>
+            <p>Illustration circle, textile craft club, photography walks, and critique sessions.</p>
+          </div>
+          <div class="card">
+            <h3>Showcase & Careers</h3>
+            <p>Annual degree show, industry reviews, internships, and portfolio mentorship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-title">
+          <h2 id="contactTitle">Contact Us</h2>
+          <span class="tag">We’re here to help</span>
+        </div>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>Address</h3>
+            <p>Chatter Klass, Azad Jammu & Kashmir, Pakistan</p>
+            <p class="muted">Email: info@example.edu.pk • Phone: +92 300 0000000</p>
+            <div class="divider"></div>
+            <h3>Newsletter</h3>
+            <form onsubmit="event.preventDefault(); alert('Subscribed!'); this.reset();">
+              <label for="newsletter">Email</label>
+              <input id="newsletter" type="email" required placeholder="you@example.com" />
+              <div style="margin-top:.6rem"><button class="btn" type="submit">Subscribe</button></div>
+            </form>
+          </div>
+          <div class="card" aria-label="Map placeholder">
+            <h3>Find Us</h3>
+            <p class="muted">Embed a map here when you deploy (Google Maps or OpenStreetMap).</p>
+            <div style="height:280px; border-radius:12px; background:repeating-linear-gradient(45deg, color-mix(in srgb, var(--muted) 12%, transparent), color-mix(in srgb, var(--muted) 12%, transparent) 10px, transparent 10px, transparent 20px);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer aria-label="Site footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="https://i.imghippo.com/files/ZJA2513tw.png" alt="Chatter Klass AJK Logo" loading="lazy" />
+          <strong>Chatter Klass AJK</strong>
+        </div>
+        <p class="footnote">© <span id="year"></span> Chatter Klass AJK. All rights reserved.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <ul>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="YouTube">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dark mode toggle with persistence
+    (function(){
+      const root = document.documentElement;
+      const saved = localStorage.getItem('theme');
+      if(saved){ root.setAttribute('data-theme', saved); }
+      document.getElementById('themeToggle').addEventListener('click', ()=>{
+        const next = root.getAttribute('data-theme') === 'dark' ? '' : 'dark';
+        root.setAttribute('data-theme', next);
+        if(next) localStorage.setItem('theme', next); else localStorage.removeItem('theme');
+      });
+    })();
+
+    // Mobile menu
+    (function(){
+      const btn = document.getElementById('menuToggle');
+      const panel = document.getElementById('mobile-menu');
+      btn.addEventListener('click', ()=>{
+        const open = panel.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open);
+      });
+    })();
+
+    // Gallery filter
+    (function(){
+      const buttons = document.querySelectorAll('.filters button');
+      const items = document.querySelectorAll('#galleryGrid [data-cat]');
+      buttons.forEach(btn=>btn.addEventListener('click',()=>{
+        buttons.forEach(b=>{b.classList.remove('active'); b.setAttribute('aria-pressed','false');});
+        btn.classList.add('active'); btn.setAttribute('aria-pressed','true');
+        const f = btn.dataset.filter;
+        items.forEach(fig=>{
+          fig.style.display = (f==='all' || fig.dataset.cat===f) ? '' : 'none';
+        });
+      }));
+    })();
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
